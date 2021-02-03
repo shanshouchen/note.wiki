@@ -35,12 +35,12 @@ Homebrew 是一款自由及开放源代码的软件包管理系统，用以简�
 
 执行下属命令：
 ```sh
-# 重置brew.git:
-	$ cd "$(brew --repo)"
-	$ git remote set-url origin https://github.com/Homebrew/brew.git
-	# 重置homebrew-core.git:
-	$ cd "$(brew --repo)/Library/Taps/homebrew/homebrew-core"
-	$ git remote set-url origin https://github.com/Homebrew/homebrew-core.git
+    # 重置brew.git:
+    $ cd "$(brew --repo)"
+    $ git remote set-url origin https://github.com/Homebrew/brew.git
+    # 重置homebrew-core.git:
+    $ cd "$(brew --repo)/Library/Taps/homebrew/homebrew-core"
+    $ git remote set-url origin https://github.com/Homebrew/homebrew-core.git
 ```
 然后删掉 `HOMEBREW_BOTTLE_DOMAIN` 环境变量，将你终端文件`~/.bash_profile`或者`~/.zshrc` 中`HOMEBREW_BOTTLE_DOMAIN `删除
 
